@@ -11,4 +11,5 @@ Booster Cat provides ads based on the user's search preferences.
 
 
 Precise Android permissions
+
 android.permission.READ_PHONE_STATE
