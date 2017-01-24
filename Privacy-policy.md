@@ -5,9 +5,9 @@
 Booster Cat saves the highscore to the cellphone's SD card.
 
 
-**Phone Calls**
+**Ads**
 
-Booster Cat checks to see if you receive a call so it falls to the background when it happens.
+Booster Cat provides ads based on the user's search preferences.
 
 
 Precise Android permissions
