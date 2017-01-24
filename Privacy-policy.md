@@ -1,11 +1,11 @@
 **PRIVACY POLICY**
 
-Storage
+**Storage**
 
 Booster Cat saves the highscore to the cellphone's SD card.
 
 
-Phone Calls
+**Phone Calls**
 
 Booster Cat checks to see if you receive a call so it falls to the background when it happens.
 
